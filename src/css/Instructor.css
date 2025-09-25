@@ -1,0 +1,68 @@
+.layout {
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .content {
+    max-width: 1000px;
+    width: 100%;
+  }
+  
+  .card {
+    text-align: center;
+    border-radius: 8px;
+    padding: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: 8px auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form {
+    margin-top: 16px;
+    text-align: left;
+  }
+  
+  .form .ant-form-item {
+    margin-bottom: 16px;
+  }
+  
+  .success-message {
+    margin-top: 16px;
+    display: block;
+  }
+  
+  .secondary-card {
+    text-align: left;
+  }
+  
+  .message-section {
+    padding: 10px;
+    border-radius: 6px;
+  }
+  
+  .change-request-details {
+    margin-top: 10px;
+  }
+  
+  .action-buttons {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 10px;
+  }
+  
+  .header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+  }
+  .scrollable-list{
+    max-height: 300px;
+    overflow-y: auto; 
+    border: 1px solid #ccc;
+    padding: 10px;
+  }
